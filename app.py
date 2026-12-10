@@ -1011,31 +1011,39 @@ class ResumeApp:
             </div>
         """, unsafe_allow_html=True)
         
-        # Profile Section
-        st.markdown(f"""
+       # Profile Section
+        st.markdown("""
             <div class="profile-section">
-                <img src="{image_base64 if image_base64 else 'https://avatars.githubusercontent.com/Hunterdii'}" 
-                     alt="Het Patel" 
-                     class="profile-image"
-                     onerror="this.onerror=null; this.src='https://avatars.githubusercontent.com/Hunterdii';">
-                <h2 class="profile-name">Het Patel (Hunterdii)</h2>
-                <p class="profile-title">Full Stack Developer & AI/ML Enthusiast</p>
-                <div class="social-links">
-                    <a href="https://github.com/Hunterdii" class="social-link" target="_blank">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/patel-hetkumar-sandipbhai-8b110525a/" class="social-link" target="_blank">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="mailto:hunterdii9879@gmail.com" class="social-link" target="_blank">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                </div>
+                <h2 class="profile-name">Rakhi Sharma &amp; Shally Singh</h2>
+                <p class="profile-title">B.Tech CSE Developers &amp; AI/ML Builders</p>
                 <p class="bio-text">
-                    Hello! I'm a passionate Full Stack Developer with expertise in AI and Machine Learning. 
-                    I created Smart Resume AI to revolutionize how job seekers approach their career journey. 
-                    With my background in both software development and AI, I've designed this platform to 
-                    provide intelligent, data-driven insights for resume optimization.
+                    Hello! We are Rakhi Sharma and Shally Singh. We customized this Smart Resume AI 
+                    workspace to help candidates analyze, structure, and refine their resumes with 
+                    clear, practical feedback.
+                </p>
+            </div>
+        """, unsafe_allow_html=True)
+        
+        # Vision Section
+        st.markdown("""
+            <div class="vision-section">
+                <i class="fas fa-lightbulb vision-icon"></i>
+                <h2 class="vision-title">Our Vision</h2>
+                <p class="vision-text">
+                    "Our vision is to make resume evaluation and career preparation clearer, more accessible, 
+                    and tailored to real role requirements through practical AI and intuitive design."
+                </p>
+            </div>
+        """, unsafe_allow_html=True)
+        
+        # Vision Section
+        st.markdown("""
+            <div class="vision-section">
+                <i class="fas fa-lightbulb vision-icon"></i>
+                <h2 class="vision-title">Our Vision</h2>
+                <p class="vision-text">
+                    "Our vision is to make resume evaluation and career preparation clearer, more accessible, 
+                    and tailored to real role requirements through practical AI and intuitive design."
                 </p>
             </div>
         """, unsafe_allow_html=True)
