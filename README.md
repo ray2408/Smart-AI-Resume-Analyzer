@@ -99,45 +99,7 @@ Get real-time feedback, boost your resume’s impact, and maximize your chances 
    - Export your resume in **PDF** format, ready for submission.  
 
 
-## <img src="https://github.com/user-attachments/assets/76906dbc-343d-4267-ace5-048d428fff42" width="30px"> **Setup in Minutes**  
-
-Follow these steps to run Smart Resume AI:  
-
-#### **Setup Instructions** 🛠️
-
-1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/Hunterdii/resume-analyzer-ai.git
-   cd Smart-AI-Resume-Analyzer
-   ```
-
-2. **Create a virtual environment:**
-
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
-
-3. **Install dependencies:**
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Download the spaCy model:**
-
-   ```bash
-   python -m spacy download en_core_web_sm
-   ```
-   
-``Congratulations 🥳😱 your set-up 👆 and installation is finished 🥳😱``
-
-5. **Run the application:**
-
-   ```bash
-   streamlit run app.py
-   ```
+## <img src="https://github.com/user-attachments/assets/76906dbc-343d-4267-ace5-048d428fff42" width="30px">
 
 ## Known Bug 🚨 Autofill Glitch in Resume Builder!  
 
